@@ -13,21 +13,24 @@ The submitted prototype is the November 17 checkpoint revision. The working rese
 ### Final deliverables
 
 - [Final Product Requirements Document](prd-final.md)
-- [Implementation and Ethics Reflection](implementation-ethics.md) — student review draft.
+- [Implementation and Ethics Reflection](implementation-ethics.md)
 - [Working Replit prototype](https://lab-lens-ai-landing-page.replit.app) — select **Try the research demo**, **Try sample notes**, and **Find record** for `NiO-17`. Inspect the source excerpts and **Needs review**. Use fictional or non-confidential inputs only.
 - [Existing checkpoint test table](revision.md#five-executed-evaluation-cases)
 - [Peer feedback and response](revision.md#anonymized-feedback-and-response)
 - [Before-and-after comparison](revision.md#same-task-before-and-after)
 - [Risk response and limitations](revision.md#ai-role-and-research-integrity-risk)
 - [AI-use disclosure](ai-use-disclosure.md) and [final disclosure update](final-ai-use-addendum.md)
+- [Final presentation summary and one-minute elevator pitch](docs/final-pitch.md)
 - [Narrated demo video (Google Drive)](https://drive.google.com/file/d/1dLYZAlL1SUArmibqInzlryDiN2-Ro1ja/view?usp=drive_link) — existing checkpoint recording, approximately 2:49, to be reused after verifying access and accuracy.
+
+**Submission:** Submit this public repository URL and the actual narrated video file together in Canvas. The individual presentation slide belongs in the shared class deck. Video sharing permissions and slide placement must be checked separately.
 
 The existing checkpoint report records five automated evaluation cases and a limited browser walkthrough of the fictional sample. These results are not scientific validation, independent usability studies, or evidence of live model performance. See the existing sections below for code, setup, architecture, privacy and test details.
 
 ## Course revision resources
 
 - [Project Prototype Revision report](revision.md) — prioritized changes, anonymized feedback response, five executed evaluation cases, before/after comparison, and research-integrity risk.
-- [AI-use disclosure draft](ai-use-disclosure.md) — tools, representative prompts, assistance provided, verification, and student-review reminders.
+- [Checkpoint AI-use disclosure](ai-use-disclosure.md) — tools, representative prompts, assistance provided, and verification. See the final disclosure update above.
 - [Demo recording storyboard](docs/demo-recording-storyboard.md) — timed 2–3 minute speaker notes and submission checklist.
 - [Current prototype](https://lab-lens-ai-landing-page.replit.app)
 - [Public GitHub repository](https://github.com/msohail2-nd/LabLens-AI)
