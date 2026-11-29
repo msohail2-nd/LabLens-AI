@@ -1,12 +1,12 @@
-# AI-Use Disclosure (Draft for Student Review)
+# AI-Use Disclosure — Checkpoint Development
 
-This disclosure describes the AI assistance visible in this Replit project history. Review and correct it before submitting; do not claim personal verification that you did not perform.
+This disclosure records the AI assistance visible in the checkpoint project history. The [final project disclosure update](final-ai-use-addendum.md) records subsequent AI assistance and the limits of verification.
 
 ## Tools used
 
 - **Replit Agent:** Used in this Replit workspace to inspect and revise the LabLens page, add deterministic browser-side demo code and automated tests, and draft project documentation.
 - **Underlying model name:** Not available in the project history, so no model name is claimed.
-- **ChatGPT and GitHub connector:** ChatGPT helped plan the LIMS comparison and prototype revisions, interpret peer and rubric feedback, draft the narrated demo script and course documentation, inspect the public repository, and update files through the connected GitHub tool. These actions are documented in the project conversation. The student should still review and correct this disclosure before submission.
+- **ChatGPT and GitHub connector:** ChatGPT helped plan the LIMS comparison and prototype revisions, interpret peer and rubric feedback, draft the narrated demo script and course documentation, inspect the public repository, and update files through the connected GitHub tool. These actions are documented in the project conversation. The final project update records the subsequent documentation and presentation work.
 
 ## Representative instructions
 
@@ -28,7 +28,7 @@ The demo behavior is rule-based TypeScript, not AI output. No model-generated re
 
 The project instructions specified that LabLens should complement LIMS/ELNs, not claim to replace them; that the demo must not guess which conflicting solvent ratio is correct; and that optional files should be handled locally rather than uploaded. Those constraints were implemented. In response to a peer suggestion to upload arbitrary data, the implemented scope was deliberately adapted to limited browser-local TXT/CSV handling rather than sending confidential research records to a new server. This document does not claim that the student independently reviewed every code change or personally performed the automated tests.
 
-The no-guessing and local-only choices are prompt-specified design decisions for the student to review before submission; they are not evidence of a separate post-implementation approval.
+The no-guessing and local-only choices are prompt-specified design decisions; they are not evidence of a separate post-implementation approval.
 
 The report’s “after” observations are primarily tied to the automated tests in `revision.md`. The project owner also personally opened the published demo, inspected NiO-17 evidence and the unresolved review question, and shared screenshots from that browser walkthrough on November 17. The owner recorded a narrated demonstration and reports sharing it with the instructors. This user testing is narrower than a full code review or security audit.
 
@@ -36,4 +36,4 @@ The report’s “after” observations are primarily tied to the automated test
 
 The executed checks and their outcomes are recorded in `revision.md` and `README.md`. The test harness verifies five representative cases, including a local file-input component path; it is not a manual test in a real browser and does not establish scientific correctness or comprehensive privacy protection.
 
-Outstanding: the student should review this disclosure in their own words, verify that the invited instructors can play the linked Google Drive recording, confirm the published site and GitHub links, and submit the actual video file plus repository URL to Canvas. The GitHub source merge is already published. No complete real-browser upload/network audit or live AI-model evaluation has been performed.
+The GitHub source merge is published. The student remains responsible for checking the accuracy of personal reflections, the published site and instructor video permissions, and submitting the video file plus repository URL to Canvas. No complete real-browser upload/network audit or live AI-model evaluation has been performed.
