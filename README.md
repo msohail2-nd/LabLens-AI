@@ -4,6 +4,26 @@ LabLens AI is a landing page and beta-interest site for a planned research-conti
 
 The website includes a deterministic, local-only record-to-evidence prototype to make the concept testable. It does not use an AI model.
 
+## Final Project — Build, Evaluate, and Defend
+
+**ESTM 60224 · Muhammad Sohail · December 3, 2026**
+
+The submitted prototype is the November 17 checkpoint revision. The working research demo uses local deterministic matching; there is no live generative AI model. The illustrative dashboard is not a functioning research workspace.
+
+### Final deliverables
+
+- [Final Product Requirements Document](prd-final.md)
+- [Implementation and Ethics Reflection](implementation-ethics.md) — student review draft.
+- [Working Replit prototype](https://lab-lens-ai-landing-page.replit.app) — select **Try the research demo**, **Try sample notes**, and **Find record** for `NiO-17`. Inspect the source excerpts and **Needs review**. Use fictional or non-confidential inputs only.
+- [Existing checkpoint test table](revision.md#five-executed-evaluation-cases)
+- [Peer feedback and response](revision.md#anonymized-feedback-and-response)
+- [Before-and-after comparison](revision.md#same-task-before-and-after)
+- [Risk response and limitations](revision.md#ai-role-and-research-integrity-risk)
+- [AI-use disclosure](ai-use-disclosure.md) and [final disclosure update](final-ai-use-addendum.md)
+- [Narrated demo video (Google Drive)](https://drive.google.com/file/d/1dLYZAlL1SUArmibqInzlryDiN2-Ro1ja/view?usp=drive_link) — existing checkpoint recording, approximately 2:49, to be reused after verifying access and accuracy.
+
+The existing checkpoint report records five automated evaluation cases and a limited browser walkthrough of the fictional sample. These results are not scientific validation, independent usability studies, or evidence of live model performance. See the existing sections below for code, setup, architecture, privacy and test details.
+
 ## Course revision resources
 
 - [Project Prototype Revision report](revision.md) — prioritized changes, anonymized feedback response, five executed evaluation cases, before/after comparison, and research-integrity risk.
@@ -13,7 +33,7 @@ The website includes a deterministic, local-only record-to-evidence prototype to
 - [Public GitHub repository](https://github.com/msohail2-nd/LabLens-AI)
 - [Replit development project](https://replit.com/@msohailnd/LabLens-AI-landing-page)
 
-**Course milestone:** Project Prototype Revision, due November 19, 2026.
+**Previous course milestone:** Project Prototype Revision, due November 19, 2026.
 
 ## Target users
 
