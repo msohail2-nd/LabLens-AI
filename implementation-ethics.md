@@ -1,7 +1,7 @@
 # LabLens AI | Implementation and Ethics Reflection
 
 **Muhammad Sohail · ESTM 60224 · Final project · December 2026**  
-*Student-review draft: confirm that the first-person reflections and descriptions of personal decisions accurately represent your experience before submission.*
+*AI-assisted preparation is described in the [final AI-use disclosure](final-ai-use-addendum.md).*
 
 ## Product judgment
 
@@ -15,7 +15,7 @@ Replit Agent assisted with the web implementation, deterministic record-search b
 
 A concrete scope revision was the response to the suggestion to support user-uploaded research data. Rather than building a general server-side upload and storage workflow, the project implements only small TXT/CSV files processed in browser memory. This makes the intended interaction testable while avoiding unnecessary storage of research records. The restriction sacrifices convenience and file coverage, but it is appropriate for a prototype whose privacy and retrieval capabilities have not been validated. Similarly, the product was directed not to guess the reason for conflicting solvent ratios; the scientific question remains open. These choices are recorded in the [checkpoint feedback response](revision.md#anonymized-feedback-and-response) and [AI-use disclosure](ai-use-disclosure.md).
 
-AI-assisted development made it easier to add functionality and test cases quickly, but it did not remove the need to decide which claims were justified. An attractive static dashboard could be mistaken for a real working system. Even passing automated tests can create excessive confidence if their scope is not understood. The revised documentation therefore identifies static features as illustrative, working features as deterministic and model-powered behavior as planned. The project should be evaluated on what users can actually do, not on how convincing the interface looks.
+AI-assisted development made it easier to add functionality and test cases quickly, but it did not remove the need to decide which claims were justified. One concrete correction to the AI-assisted product presentation was to retain the dashboard as a clearly labeled illustration rather than present its example summary as a generated result. The project instructions also constrained the AI-assisted implementation to local file handling and explicitly prohibited guessing the missing rationale. These changes kept the scope aligned with the evidence. An attractive static dashboard could be mistaken for a real working system. Even passing automated tests can create excessive confidence if their scope is not understood. The revised documentation therefore identifies static features as illustrative, working features as deterministic and model-powered behavior as planned. The project should be evaluated on what users can actually do, not on how convincing the interface looks.
 
 ## Risk 1 — Scientific accuracy and over-reliance
 
